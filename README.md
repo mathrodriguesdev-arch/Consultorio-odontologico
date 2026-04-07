@@ -1,28 +1,28 @@
-# 👨‍🔧 Mario e Luigi Encanadores - Landing Page
+# 🏥 Consultório Odontológico - Landing Page Institucional
 
-> Uma landing page temática e divertida desenvolvida para praticar conceitos de posicionamento, responsividade e estilização visual.
+> Uma interface limpa, moderna e confiável desenvolvida para profissionais da saúde, com foco em usabilidade e conversão de pacientes.
 
 ## 🔗 Demonstração
-**Veja o projeto online:** [Acesse aqui](https://encanador-six.vercel.app/)
+**Veja o projeto online:** [Acesse aqui](https://consultorio-odontologico-five.vercel.app/)
 
 ---
 
 ## 💻 Sobre o Projeto
-Este projeto foi focado em transformar elementos visuais temáticos em uma interface comercial funcional. O desafio foi alinhar a estética do universo Mario Bros com as boas práticas de desenvolvimento front-end, garantindo uma navegação intuitiva e um layout atraente.
+Este projeto simula uma página oficial para um consultório odontológico. O desafio principal foi criar um design que transmitisse higiene, confiança e profissionalismo através do uso estratégico de espaços em branco e uma paleta de cores sóbria. A página foi estruturada para apresentar serviços, equipe e facilitar o contato direto.
 
 ## 🛠️ Tecnologias Utilizadas
-- **HTML5:** Estruturação semântica.
-- **CSS3:** Estilização, Flexbox e efeitos visuais.
-- **JavaScript:** Lógica de interação com o usuário.
-- **Vercel:** Deploy e hospedagem.
+- **HTML5:** Estrutura semântica para melhor ranqueamento.
+- **CSS3:** Layouts com Flexbox e Grid, além de tipografia otimizada.
+- **Mobile First:** Experiência de navegação fluida em dispositivos móveis.
+- **Vercel:** Hosting e deploy automatizado.
 
 ## 🎨 Diferenciais Técnicos
-- **Fidelidade Visual:** Aplicação de cores e elementos que respeitam a identidade visual do tema.
-- **Mobile First:** Planejado para oferecer uma boa experiência em dispositivos móveis.
-- **Call to Action:** Foco em conversão através do formulário de contato.
+- **Design Clean:** Interface focada na clareza das informações para o paciente.
+- **Hierarquia Visual:** Uso de títulos e contrastes para guiar o olhar do usuário até o agendamento.
+- **Otimização de Performance:** Imagens e código leves para um carregamento rápido.
 
 ## 📸 Preview
-![Screenshot do Projeto](./preview-encanador.png)
+![Screenshot do Projeto](./preview-odonto.png)
 
 ---
 ### 👨‍💻 Contato
